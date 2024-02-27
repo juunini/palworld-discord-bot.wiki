@@ -17,6 +17,7 @@
 9. 프로토콜 및 포트는 아래와 같이 설정합니다. 그 후 `만들기` 버튼을 클릭하세요.  
     ![9](https://github.com/juunini/palworld-discord-bot/assets/41536271/ad2bdafd-7353-4cd6-9cbe-f09d90fa264d)  
 10. 여기까지 잘 따라 하셨으면 Web UI를 보실 수 있습니다. IP는 `VM 인스턴스` 쪽에서 확인 가능합니다.  
+    http://<서버IP>:60000 으로 들어가시면 됩니다.  
     ![1](https://github.com/juunini/palworld-discord-bot/assets/41536271/bb76b31c-b7f2-4bda-8055-6bdad3ad3b30)  
 11. 설정을 마친 뒤 포트를 열었던걸 삭제하고 싶다면 아래 화면을 참고해서 삭제하세요.  
     ![10](https://github.com/juunini/palworld-discord-bot/assets/41536271/41625a04-014e-460b-a081-51262d89016a)
